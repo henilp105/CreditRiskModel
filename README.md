@@ -66,41 +66,17 @@ Logistic Regression 0.72   0.68       0.63    0.655
 - Soft voting ensemble with optimized weights
 - Fixed random seeds for reproducibility
 
-## Output Files
-
-```
-models/
-├── model_comparison.csv          # Performance metrics
-├── feature_importance.csv        # Feature rankings
-├── shap_feature_importance.csv   # SHAP-based importance
-├── feature_importance.png        # Bar plot
-├── shap_summary_bar.png          # SHAP bar plot
-└── shap_summary_beeswarm.png     # SHAP beeswarm plot
-```
-
 ## Mathematical Foundation
 
-See PROJECT_JUSTIFICATION.md for formulas covering:
+See PROJECT.md for formulas covering:
 - WoE: ln(% events / % non-events)
 - IV: Σ (% events - % non-events) × WoE
 - XGBoost objective with L1/L2 regularization
 - SHAP Shapley value computation
 - Logistic regression probability model
 
-## For Job Interviews
-
-Key talking points:
+Key points:
 - "Built ensemble ML model with 5 algorithms achieving 78% ROC-AUC"
 - "Implemented WoE encoding and IV-based feature selection"
 - "Used SHAP for model explainability and business interpretation"
 - "Applied stratified splits, early stopping, and class balancing"
-
-Show recruiters:
-- models/model_comparison.csv
-- models/feature_importance.png
-- models/shap_summary_beeswarm.png
-
-## Author
-
-Developed for Financial Analytics & Credit Risk Assessment
-Date: 2024-2025
