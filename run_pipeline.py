@@ -12,9 +12,9 @@ def main():
     print("="*80 + "\n")
     
     # Step 1: Install dependencies
-    print("[1/3] Installing dependencies...")
-    subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements.txt"])
-    print("✓ Dependencies installed\n")
+    # print("[1/3] Installing dependencies...")
+    # subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements.txt"])
+    # print("✓ Dependencies installed\n")
     
     # Step 2: Run training pipeline
     print("[2/3] Running training pipeline...")
