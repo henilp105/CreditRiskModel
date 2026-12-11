@@ -1,0 +1,25 @@
+name: home_credit_stability
+dataset: home_credit_stability
+target: target
+time_column: WEEK_NUM
+split:
+  method: chronological
+  train_end: "70"
+  oot_val_end: "91"
+# WEEK_NUM is the split axis only. Replace the placeholder with decision-time
+# depth=0 columns plus the depth=1/2 aggregates from credit_quant.features.relational.
+allowlist:
+  - placeholder_origination_feature
+quarantine: []
+negative_sampling_rate: 1.0
+binning_min_share: 0.05
+binning_max_bins: 5
+binning_method: optbinning
+economics:
+  exposure: other_retail
+  lgd: 0.45
+  ead: 1.0
+  eir: 0.12
+macro_scenarios: configs/macro_scenarios.yaml
+models:
+  - lgbm_monotonic

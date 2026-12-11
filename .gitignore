@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+dist/
+build/
+
+# Loan tapes and derived matrices stay out of git. Legacy UCI files live in data/legacy/.
+data/raw/
+data/processed/
+artifacts/
+models/*.pkl
+models/*.joblib
+*.parquet
+!tests/fixtures/**

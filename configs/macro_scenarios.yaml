@@ -1,0 +1,11 @@
+# Z > 0 is a benign credit cycle and lowers the point-in-time hazard.
+scenarios:
+  - name: upside
+    weight: 0.25
+    z: [0.6, 0.4, 0.3, 0.2, 0.1]
+  - name: base
+    weight: 0.50
+    z: [0.0, 0.0, 0.0, 0.0, 0.0]
+  - name: downside
+    weight: 0.25
+    z: [-1.2, -1.6, -1.0, -0.4, 0.0]

@@ -1,0 +1,15 @@
+# Pinned from conda base on 2026-12-11. Minimum floors live in pyproject.toml.
+numpy==2.2.6
+pandas==3.0.3
+scipy==1.15.3
+scikit-learn==1.9.0
+pydantic==2.13.4
+PyYAML==6.0.3
+polars==1.42.0
+duckdb==2.0.1
+optbinning==1.1.0
+lightgbm==4.7.0
+xgboost==3.4.1
+shap==0.54.1
+statsmodels==0.15.0
+pytest==9.1.1
